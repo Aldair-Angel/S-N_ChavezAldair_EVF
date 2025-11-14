@@ -1,0 +1,10 @@
+REPORTE DE INCIDENCIAS PENDIENTES
+==================================
+
+ID: 3
+Tipo: Pelea
+Aula: 2B
+Fecha: 2025-11-15
+Estado: Pendiente
+Descripción: Dos alumnos se pelearon dentro del salon
+--------------------------------------------
